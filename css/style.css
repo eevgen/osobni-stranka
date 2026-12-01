@@ -135,7 +135,42 @@ td {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --background: #fff;
+    --text: #000;
+    --link: #003366;
+    --border: #000;
+  }
+
+  body,
+  .card,
+  .skip-link {
+    background-image: none;
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 0.125em;
+  }
+
+  a:focus-visible {
+    outline-width: 0.25rem;
+  }
+
+  .card,
+  th,
+  td {
+    border-width: 0.125rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --background: #000;
+    --text: #fff;
+    --link: #9ed5ff;
+    --border: #fff;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
