@@ -14,7 +14,13 @@ html {
 body {
   margin: 1rem;
   background-color: var(--background);
+  background-image: linear-gradient(
+          135deg,
+          color-mix(in srgb, var(--background) 85%, var(--link)),
+          var(--background)
+  );
   color: var(--text);
+
   font-size: 1rem;
   line-height: 1.5;
   overflow-wrap: anywhere;
@@ -34,6 +40,7 @@ a:focus-visible {
   outline: 0.1875rem solid currentColor;
   outline-offset: 0.1875rem;
 }
+
 
 img {
   display: block;
@@ -82,6 +89,10 @@ main > section {
   padding: 1rem;
   border: 0.0625rem solid var(--border);
   border-radius: 0.5rem;
+
+  background-color: var(--background);
+  background-color: color-mix(in srgb, var(--background) 72%, transparent);
+  backdrop-filter: blur(0.5rem);
 }
 
 .card > :first-child {
@@ -95,6 +106,7 @@ main > section {
 #projekty img {
   width: 100%;
 }
+
 
 @keyframes card-enter {
   from {
@@ -123,6 +135,7 @@ td {
   text-align: left;
   vertical-align: top;
 }
+
 
 @media (min-width: 40em) {
   .site-header nav ul {
@@ -211,8 +224,12 @@ td {
   }
 }
 
-@media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .card {
+    background-color: var(--background);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
