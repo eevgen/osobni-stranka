@@ -233,5 +233,27 @@ td {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  :root {
+    --background: Canvas;
+    --text: CanvasText;
+    --link: LinkText;
+    --border: CanvasText;
+  }
+
+  body {
+    background-image: none;
+  }
+
+  .card {
+    background-color: var(--background);
+    backdrop-filter: none;
+  }
+
+  a {
+    text-decoration-line: underline;
+  }
+
+  a:focus-visible {
+    outline: 0.25rem solid CanvasText;
+  }
 }
