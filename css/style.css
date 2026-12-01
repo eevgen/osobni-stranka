@@ -70,6 +70,14 @@ img {
   list-style: none;
 }
 
+.site-header nav a,
+#projekty .card a,
+#kontakt address a {
+  display: inline-block;
+  min-inline-size: 24px;
+  min-block-size: 24px;
+}
+
 main > section {
   margin-block: 1.5rem;
 }
