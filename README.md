@@ -6,7 +6,7 @@ Osobní portfolio s přehledem projektů, dovedností a kontaktem.
 
 | Pravidlo | Co se mění a proč |
 | --- | --- |
-| `min-width` | TODO |
+| `min-width` | Podle šířky okna se mění uspořádání navigace a počet sloupců s kartami, aby se stránka dobře četla na telefonu i na monitoru. |
 | `prefers-color-scheme` | TODO |
 | `prefers-contrast` | TODO |
 | `prefers-reduced-motion` | TODO |
