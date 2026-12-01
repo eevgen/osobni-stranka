@@ -1,8 +1,5 @@
 # Zpráva o přístupnosti
 
-Příklady řádků nahraďte vlastními výsledky. Zapište alespoň tři skutečné nálezy
-a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`).
-
 ## Výsledky nástrojů
 
 | Nástroj | Před opravami | Po opravách |
@@ -61,13 +58,6 @@ kontrolní reprodukci bez atributu `tabindex="-1"` se po Enter změnil fragment 
 Specifikace: https://www.w3.org/TR/WCAG22/ (kritérium najdete podle čísla).
 Úrovně A a AA mají dohromady 55 kritérií (31 úrovně A a 24 úrovně AA). Kritérium
 4.1.1 Parsing bylo ve verzi 2.2 odstraněno, proto v tabulce není.
-
-U každého kritéria nahraďte TODO. Ve sloupci Stav ponechte jedno ze tří slov:
-
-- **Splněno**: do posledního sloupce napište, kde a jak (například „všechny obrázky mají alt“).
-- **Nevztahuje se**: do posledního sloupce napište, proč (například „na stránce není video“).
-- **Nesplněno**: kritérium opravte a stav změňte. V odevzdané verzi nesmí zůstat žádné
-  Nesplněno ani TODO.
 
 Kritéria označená „nové“ přibyla ve verzi 2.2.
 

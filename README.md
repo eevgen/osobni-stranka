@@ -2,6 +2,8 @@
 
 Osobní portfolio s přehledem projektů, dovedností a kontaktem.
 
+**Web:** [Yevhen Kalenichenko – osobní stránka](https://eevgen.github.io/osobni-stranka/)
+
 ## Media rules
 
 | Pravidlo | Co se mění a proč |
