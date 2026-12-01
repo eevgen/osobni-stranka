@@ -11,4 +11,4 @@ Osobní portfolio s přehledem projektů, dovedností a kontaktem.
 | `prefers-contrast` | Při vyšším kontrastu jsou odkazy podtržené, okraje a fokus výraznější a barvy textu i odkazů mají vyšší kontrast ve světlém i tmavém režimu. |
 | `prefers-reduced-motion` | Při omezení pohybu vypínám animaci karet, přechod podtržení odkazů a plynulé rolování. |
 | `prefers-reduced-transparency` | Při omezení průhlednosti mají karty neprůhledné pozadí a rozmazání za nimi se vypne. |
-| `forced-colors` | TODO |
+| `forced-colors` | V režimu vynucených barev se používají systémové barvy a zůstávají viditelné okraje, podtržení odkazů a fokus. |
