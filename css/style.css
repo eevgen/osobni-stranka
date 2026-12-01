@@ -1,4 +1,6 @@
 :root {
+  color-scheme: light dark;
+
   --background: #fff;
   --text: #202020;
   --link: #174981;
@@ -125,7 +127,10 @@ td {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --background: #171a1f;
+    --text: #edf1f5;
+    --link: #8bc4ff;
+    --border: #7b8795;
   }
 }
 
