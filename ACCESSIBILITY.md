@@ -7,8 +7,9 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
-| Lighthouse (Accessibility) | TODO | TODO |
-| WAVE (Errors a Contrast Errors) | TODO | TODO |
+| Lighthouse (Accessibility) | 100/100, upozornění na časový limit při čištění mezipaměti | TODO |
+| WAVE (Errors a Contrast Errors) | 0 chyb, 0 chyb kontrastu, 0 upozornění | TODO |
+| Nu HTML Checker | 0 chyb, 0 varování | TODO |
 | Test klávesnicí | TODO | TODO |
 
 ## Nalezené problémy a jejich opravy
