@@ -8,7 +8,7 @@ Osobní portfolio s přehledem projektů, dovedností a kontaktem.
 | --- | --- |
 | `min-width` | Podle šířky okna se mění uspořádání navigace a počet sloupců s kartami, aby se stránka dobře četla na telefonu i na monitoru. |
 | `prefers-color-scheme` | Barvy stránky a posuvníků se přizpůsobí světlému nebo tmavému nastavení systému, aby text a odkazy zůstaly čitelné. |
-| `prefers-contrast` | TODO |
+| `prefers-contrast` | Při vyšším kontrastu jsou odkazy podtržené, okraje a fokus výraznější a barvy textu i odkazů mají vyšší kontrast ve světlém i tmavém režimu. |
 | `prefers-reduced-motion` | TODO |
 | `prefers-reduced-transparency` | TODO |
 | `forced-colors` | TODO |
