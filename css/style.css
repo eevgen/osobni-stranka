@@ -1,7 +1,45 @@
+:root {
+  --background: #fff;
+  --text: #202020;
+  --link: #174981;
+}
+
+body {
+  margin: 1rem;
+  background-color: var(--background);
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: var(--link);
+}
+
+a:focus-visible {
+  outline: 0.1875rem solid currentColor;
+  outline-offset: 0.1875rem;
+}
+
 img {
   display: block;
   max-width: 100%;
   height: auto;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1;
+  padding: 0.5rem 0.75rem;
+  background-color: var(--background);
+  transform: translateY(calc(-100% - 1rem));
+}
+
+.skip-link:focus {
+  transform: translateY(0);
 }
 
 @media (min-width: 40em) {
